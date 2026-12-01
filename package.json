@@ -1,0 +1,13 @@
+{
+  "name": "aoc-2026",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "day": "bun runner.ts",
+    "watch": "bun --watch runner.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5",
+    "typescript": "^7.0.2"
+  }
+}

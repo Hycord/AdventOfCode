@@ -1,0 +1,5 @@
+.env
+node_modules
+# AoC asks that inputs and puzzle text not be published
+*/input/*/input.txt
+*/prompts/
