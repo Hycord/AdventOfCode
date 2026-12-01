@@ -1,0 +1,20 @@
+{
+  "part1": {
+    "wrong": [
+      {
+        "answer": "551",
+        "hint": "low"
+      }
+    ],
+    "correct": "2572"
+  },
+  "part2": {
+    "wrong": [
+      {
+        "answer": "2784",
+        "hint": "high"
+      }
+    ],
+    "correct": "2631"
+  }
+}
