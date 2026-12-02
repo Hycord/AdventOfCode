@@ -1,0 +1,23 @@
+{
+  "part1": {
+    "wrong": [
+      {
+        "answer": "3199"
+      },
+      {
+        "answer": "3394"
+      },
+      {
+        "answer": "4452"
+      },
+      {
+        "answer": "4022"
+      }
+    ],
+    "correct": "3790"
+  },
+  "part2": {
+    "wrong": [],
+    "correct": "6409"
+  }
+}
